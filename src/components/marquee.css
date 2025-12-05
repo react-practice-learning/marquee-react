@@ -1,0 +1,20 @@
+.app{
+    margin-top: 200px;
+}
+.title{
+    text-align: center;
+}
+.clientsImgs{
+    display:  flex;
+   gap: 10px;
+    margin: 16px 0;
+}
+.clientImg{
+    width: 150px;
+    height: 100px;
+    border: 2px solid black;
+    margin: auto;
+    padding: .24rem;
+    object-fit: cover;
+
+}
